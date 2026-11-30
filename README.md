@@ -1,6 +1,6 @@
 # 👋 Gabriel Perroteau
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:1F4E79,100:2E75B6&height=180&section=header&text=Gabriel%20Perroteau&fontSize=42&fontColor=ffffff&animation=fadeIn)
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:6B21A8,50:9333EA,100:C026D3&height=180&section=header&text=Gabriel%20Perroteau&fontSize=42&fontColor=ffffff&animation=fadeIn)
 
 ### Étudiant en BTS SIO | Passionné de Cybersécurité
 
